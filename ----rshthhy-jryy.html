@@ -1,0 +1,1510 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+        <meta name="description" content="مقدمه‌ای بر زبان برنامه‌نویسی VB.NET از طریق مثال‌ها">
+      
+      
+        <meta name="author" content="Serge Tahé">
+      
+      
+        <link rel="canonical" href="https://stahe.github.io/fa-vbnet-mars-2004/----rshthhy-jryy.html">
+      
+      
+        <link rel="prev" href="dstrsy-bh-pyghhy-ddh.html">
+      
+      
+        <link rel="next" href="brnmhnwysy-tcp-ip.html">
+      
+      
+        
+      
+      
+      <link rel="icon" href="assets/images/favicon.png">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.7.0">
+    
+    
+      
+        <title>8. رشته‌های اجرایی - مقدمه‌ای بر زبان برنامه‌نویسی VB.NET از طریق مثال‌ها</title>
+      
+    
+    
+      <link rel="stylesheet" href="assets/stylesheets/main.618322db.min.css">
+      
+        
+        <link rel="stylesheet" href="assets/stylesheets/palette.ab4e12ef.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,700,700i%7CRoboto+Mono:400,400i,700,700i&display=fallback">
+        <style>:root{--md-text-font:"Roboto";--md-code-font:"Roboto Mono"}</style>
+      
+    
+    
+      <link rel="stylesheet" href="stylesheets/focus.css">
+    
+      <link rel="stylesheet" href="stylesheets/bidi.css">
+    
+    <script>__md_scope=new URL(".",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-EBZC3JVJNR"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    var siteName = "مقدمه‌ای بر زبان برنامه‌نویسی VB.NET از طریق مثال‌ها";
+    gtag('config', 'G-EBZC3JVJNR', {
+        'page_title': siteName
+    });
+  </script>
+
+    
+    
+  </head>
+  
+  
+    
+    
+      
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="blue" data-md-color-accent="purple">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#8" class="md-skip">
+          Skip to content
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Header">
+    <a href="index.html" title="مقدمه‌ای بر زبان برنامه‌نویسی VB.NET از طریق مثال‌ها" class="md-header__button md-logo" aria-label="مقدمه‌ای بر زبان برنامه‌نویسی VB.NET از طریق مثال‌ها" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            مقدمه‌ای بر زبان برنامه‌نویسی VB.NET از طریق مثال‌ها
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              8.     رشته‌های اجرایی
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+        <form class="md-header__option" data-md-component="palette">
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: light)" data-md-color-scheme="default" data-md-color-primary="blue" data-md-color-accent="purple"  aria-label="تغییر به حالت تاریک"  type="radio" name="__palette" id="__palette_0">
+    
+      <label class="md-header__button md-icon" title="تغییر به حالت تاریک" for="__palette_1" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a4 4 0 0 0-4 4 4 4 0 0 0 4 4 4 4 0 0 0 4-4 4 4 0 0 0-4-4m0 10a6 6 0 0 1-6-6 6 6 0 0 1 6-6 6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
+      </label>
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: dark)" data-md-color-scheme="slate" data-md-color-primary="blue" data-md-color-accent="purple"  aria-label="به حالت روشن بروید"  type="radio" name="__palette" id="__palette_1">
+    
+      <label class="md-header__button md-icon" title="به حالت روشن بروید" for="__palette_0" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 18c-.89 0-1.74-.2-2.5-.55C11.56 16.5 13 14.42 13 12s-1.44-4.5-3.5-5.45C10.26 6.2 11.11 6 12 6a6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
+      </label>
+    
+  
+</form>
+      
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Search">
+        
+        <button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Initializing search
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+      <div class="md-header__source">
+        <a href="https://stahe.github.io/fa-vbnet-mars-2004" title="Go to repository" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M439.6 236.1 244 40.5c-5.4-5.5-12.8-8.5-20.4-8.5s-15 3-20.4 8.4L162.5 81l51.5 51.5c27.1-9.1 52.7 16.8 43.4 43.7l49.7 49.7c34.2-11.8 61.2 31 35.5 56.7-26.5 26.5-70.2-2.9-56-37.3L240.3 199v121.9c25.3 12.5 22.3 41.8 9.1 55-6.4 6.4-15.2 10.1-24.3 10.1s-17.8-3.6-24.3-10.1c-17.6-17.6-11.1-46.9 11.2-56v-123c-20.8-8.5-24.6-30.7-18.6-45L142.6 101 8.5 235.1C3 240.6 0 247.9 0 255.5s3 15 8.5 20.4l195.6 195.7c5.4 5.4 12.7 8.4 20.4 8.4s15-3 20.4-8.4l194.7-194.7c5.4-5.4 8.4-12.8 8.4-20.4s-3-15-8.4-20.4"/></svg>
+  </div>
+  <div class="md-source__repository">
+    GitHub
+  </div>
+</a>
+      </div>
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+
+  
+
+<nav class="md-nav md-nav--primary md-nav--integrated" aria-label="Navigation" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href="index.html" title="مقدمه‌ای بر زبان برنامه‌نویسی VB.NET از طریق مثال‌ها" class="md-nav__button md-logo" aria-label="مقدمه‌ای بر زبان برنامه‌نویسی VB.NET از طریق مثال‌ها" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    مقدمه‌ای بر زبان برنامه‌نویسی VB.NET از طریق مثال‌ها
+  </label>
+  
+    <div class="md-nav__source">
+      <a href="https://stahe.github.io/fa-vbnet-mars-2004" title="Go to repository" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M439.6 236.1 244 40.5c-5.4-5.5-12.8-8.5-20.4-8.5s-15 3-20.4 8.4L162.5 81l51.5 51.5c27.1-9.1 52.7 16.8 43.4 43.7l49.7 49.7c34.2-11.8 61.2 31 35.5 56.7-26.5 26.5-70.2-2.9-56-37.3L240.3 199v121.9c25.3 12.5 22.3 41.8 9.1 55-6.4 6.4-15.2 10.1-24.3 10.1s-17.8-3.6-24.3-10.1c-17.6-17.6-11.1-46.9 11.2-56v-123c-20.8-8.5-24.6-30.7-18.6-45L142.6 101 8.5 235.1C3 240.6 0 247.9 0 255.5s3 15 8.5 20.4l195.6 195.7c5.4 5.4 12.7 8.4 20.4 8.4s15-3 20.4-8.4l194.7-194.7c5.4-5.4 8.4-12.8 8.4-20.4s-3-15-8.4-20.4"/></svg>
+  </div>
+  <div class="md-source__repository">
+    GitHub
+  </div>
+</a>
+    </div>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="index.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    خوش آمدید
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="mqdmh.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    1. مقدمه
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="mbny-zbn-vbnet.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    2. مبانی زبان VB.NET
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="khlsh-skhtrh-rbh.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    3. کلاس‌ها، ساختارها، رابط‌ها
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="khlshy-prkhrbrd-net.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    4. کلاس‌های پرکاربرد .NET
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="rbhy-khrbry-grfykhy-b-vbnet-w-vsnet.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    5. رابط‌های کاربری گرافیکی با VB.NET و VS.NET
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="prdzsh-rwydd.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    6. پردازش رویداد
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="dstrsy-bh-pyghhy-ddh.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    7. دسترسی به پایگاه‌های داده
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    8.     رشته‌های اجرایی
+  
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="----rshthhy-jryy.html" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    8.     رشته‌های اجرایی
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#81" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        8.1. مقدمه
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#82" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        8.2. ایجاد نخ‌های اجرایی
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#83" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        8.3. اهمیت رشته‌ها
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#84" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        8.4. دسترسی به منابع مشترک
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#85" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        8.5. دسترسی انحصاری به یک منبع مشترک
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#86" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        8.6. همگام‌سازی مبتنی بر رویداد
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="brnmhnwysy-tcp-ip.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    9. برنامه‌نویسی TCP-IP
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="khdmt-wb.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    10. خدمات وب
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="dmh-drd.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    11. ادامه دارد…
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+
+<h1 id="8">8. <span style="color: #365f91">رشته‌های اجرایی</span></h1>
+<h2 id="81">8.1. <span style="color: #4f81bd">مقدمه</span></h2>
+<p>وقتی یک برنامه اجرا می‌شود، در یک جریان اجرایی به نام <strong>نخ</strong> اجرا می‌گردد. کلاس .<bdi dir="ltr" class="odt-ltr-term">NET</bdi> که مدل‌سازی یک <bdi dir="ltr" class="odt-ltr-term">thread</bdi> را بر عهده دارد، کلاس <bdi dir="ltr" class="odt-ltr-term">System.Threading.Thread</bdi> است و تعریف زیر را دارد:</p>
+<p><img src="images/100000000000022B0000009C8D3F3E58.png" width="555" height="156" style="width:14.683cm;height:4.128cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/100000000000022B0000009C8D3F3E58.png" /></p>
+<p>ما تنها از برخی از ویژگی‌ها و متدهای این کلاس استفاده خواهیم کرد:</p>
+<table dir="rtl" class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td dir="rtl" style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: right;"><div markdown="block">
+<div class="highlight"><pre><span></span><code><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a>CurrentThread - propriété statique
+</code></pre></div>
+</div></td><td dir="rtl" style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: right;"><div style="margin:0 0 0.5em 0">رشته‌ای را که در حال اجراست بازمی‌گرداند</div></td></tr><tr><td dir="rtl" style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: right;"><div markdown="block">
+<div class="highlight"><pre><span></span><code><a id="__codelineno-1-1" name="__codelineno-1-1" href="#__codelineno-1-1"></a>Name - propriété d&#39;objet
+</code></pre></div>
+</div></td><td dir="rtl" style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: right;"><div style="margin:0 0 0.5em 0">نام نخ</div></td></tr><tr><td dir="rtl" style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: right;"><div markdown="block">
+<div class="highlight"><pre><span></span><code><a id="__codelineno-2-1" name="__codelineno-2-1" href="#__codelineno-2-1"></a>isAlive - propriété d&#39;objet
+</code></pre></div>
+</div></td><td dir="rtl" style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: right;"><div style="margin:0 0 0.5em 0">نشان می‌دهد که آیا نخ فعال است (<bdi dir="ltr" class="odt-ltr-term">true</bdi>) یا خیر (<bdi dir="ltr" class="odt-ltr-term">false</bdi>)</div></td></tr><tr><td dir="rtl" style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: right;"><div markdown="block">
+<div class="highlight"><pre><span></span><code><a id="__codelineno-3-1" name="__codelineno-3-1" href="#__codelineno-3-1"></a>Start - méthode d&#39;objet
+</code></pre></div>
+</div></td><td dir="rtl" style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: right;"><div style="margin:0 0 0.5em 0">یک تاپیک را آغاز می‌کند</div></td></tr><tr><td dir="rtl" style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: right;"><div markdown="block">
+<div class="highlight"><pre><span></span><code><a id="__codelineno-4-1" name="__codelineno-4-1" href="#__codelineno-4-1"></a>Abort - méthode d&#39;objet
+</code></pre></div>
+</div></td><td dir="rtl" style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: right;"><div style="margin:0 0 0.5em 0">پایان دادن دائمی به یک نخ</div></td></tr><tr><td dir="rtl" style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: right;"><div markdown="block">
+<div class="highlight"><pre><span></span><code><a id="__codelineno-5-1" name="__codelineno-5-1" href="#__codelineno-5-1"></a>Sleep(n) - méthode statique
+</code></pre></div>
+</div></td><td dir="rtl" style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: right;"><div style="margin:0 0 0.5em 0">یک تار را برای n میلی‌ثانیه معلق می‌کند</div></td></tr><tr><td dir="rtl" style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: right;"><div markdown="block">
+<div class="highlight"><pre><span></span><code><a id="__codelineno-6-1" name="__codelineno-6-1" href="#__codelineno-6-1"></a>Suspend() - méthode d&#39;objet
+</code></pre></div>
+</div></td><td dir="rtl" style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: right;"><div style="margin:0 0 0.5em 0">اجرای یک نخ را به‌طور موقت معلق می‌کند</div></td></tr><tr><td dir="rtl" style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: right;"><div markdown="block">
+<div class="highlight"><pre><span></span><code><a id="__codelineno-7-1" name="__codelineno-7-1" href="#__codelineno-7-1"></a>Resume() - méthode d&#39;objet
+</code></pre></div>
+</div></td><td dir="rtl" style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: right;"><div style="margin:0 0 0.5em 0">اجرای یک نخ معلق‌شده را از سر می‌گیرد</div></td></tr><tr><td dir="rtl" style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: right;"><div markdown="block">
+<div class="highlight"><pre><span></span><code><a id="__codelineno-8-1" name="__codelineno-8-1" href="#__codelineno-8-1"></a>Join() - méthode d&#39;objet
+</code></pre></div>
+</div></td><td dir="rtl" style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: right;"><div style="margin:0 0 0.5em 0">عملیات مسدودکننده – منتظر پایان نخ می‌شود قبل از اینکه به دستور بعدی ادامه دهد</div></td></tr></table>
+
+<p>بیایید نگاهی به یک برنامه ساده بیندازیم که وجود یک نخ اجرای اصلی را نشان می‌دهد، نخی که در آن تابع <bdi dir="ltr" class="odt-ltr-term">Main</bdi> یک کلاس اجرا می‌شود:</p>
+<div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-vb.net">
+<span class="odt-code-line"><span class="odt-code-line-content">&#x27; استفاده از رشته‌ها</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">Imports</span> System</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">Imports</span> System.Threading</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">Public</span> <span style="color:#0000ff">Module</span> thread1</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#0000ff">Public</span> <span style="color:#0000ff">Sub</span> Main()</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        &#x27; ابتدایی‌سازی نخ جاری</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#0000ff">Dim</span> main <span style="color:#0000ff">As</span> Thread = Thread.CurrentThread</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        &#x27; نمایش</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        Console.Out.WriteLine((&quot;Thread courant : &quot; + main.Name))</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        &#x27; تغییر نام</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        main.Name = &quot;main&quot;</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        &#x27;بررسی</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        Console.Out.WriteLine((&quot;Thread courant : &quot; + main.Name))</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        &#x27;حلقه بی‌نهایت</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#0000ff">While</span> <span style="color:#0000ff">True</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">            &#x27; نمایش</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">            Console.Out.WriteLine((main.Name + &quot; : &quot; + DateTime.Now.ToString(&quot;hh:mm:ss&quot;)))</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">            &#x27; ایست موقت</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">            Thread.Sleep(1000)</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#0000ff">End</span> <span style="color:#0000ff">While</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#0000ff">End</span> <span style="color:#0000ff">Sub</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">End</span> <span style="color:#0000ff">Module</span></span></span>
+</code></pre></div>
+
+<p>خروجی صفحه:</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-9-1" name="__codelineno-9-1" href="#__codelineno-9-1"></a>dos&gt;thread1
+<a id="__codelineno-9-2" name="__codelineno-9-2" href="#__codelineno-9-2"></a>Thread courant :
+<a id="__codelineno-9-3" name="__codelineno-9-3" href="#__codelineno-9-3"></a>Thread courant : main
+<a id="__codelineno-9-4" name="__codelineno-9-4" href="#__codelineno-9-4"></a>main : 06:13:55
+<a id="__codelineno-9-5" name="__codelineno-9-5" href="#__codelineno-9-5"></a>main : 06:13:56
+<a id="__codelineno-9-6" name="__codelineno-9-6" href="#__codelineno-9-6"></a>main : 06:13:57
+<a id="__codelineno-9-7" name="__codelineno-9-7" href="#__codelineno-9-7"></a>main : 06:13:58
+<a id="__codelineno-9-8" name="__codelineno-9-8" href="#__codelineno-9-8"></a>main : 06:13:59
+</code></pre></div>
+<p>مثال قبلی نکات زیر را نشان می‌دهد:</p>
+<ul>
+  <li>تابع <bdi dir="ltr" class="odt-ltr-term">Main</bdi> در یک تِرد به‌درستی اجرا می‌شود
+  </li>
+  <li>می‌توانید از طریق <bdi dir="ltr" class="odt-ltr-term">Thread.CurrentThread</bdi> به ویژگی‌های این نخ دسترسی پیدا کنید
+  </li>
+  <li>نقش متد <bdi dir="ltr" class="odt-ltr-term">Sleep.</bdi> در اینجا، ترید در حال اجرای <bdi dir="ltr" class="odt-ltr-term">Main</bdi> در فواصل زمانی منظم بین دو نمایش به مدت ۱ ثانیه به خواب می‌رود.
+  </li>
+</ul>
+
+<h2 id="82">8.2. <span style="color: #4f81bd">ایجاد نخ‌های اجرایی</span></h2>
+<p>ممکن است برنامه‌هایی وجود داشته باشند که در آن‌ها بخش‌هایی از کد به‌طور «هم‌زمان» در نخ‌های اجرایی مختلف اجرا شوند. وقتی می‌گوییم <bdi dir="ltr" class="odt-ltr-term">thread</bdi>ها به‌طور هم‌زمان اجرا می‌شوند، اغلب این یک نام‌گذاری نادرست است. اگر ماشین تنها یک پردازنده داشته باشد – که هنوز هم اغلب چنین است – <bdi dir="ltr" class="odt-ltr-term">thread</bdi>ها این پردازنده را به اشتراک می‌گذارند: هر یک به نوبت برای مدت کوتاهی (چند میلی‌ثانیه) به آن دسترسی پیدا می‌کنند. این همان چیزی است که توهم اجرای موازی را ایجاد می‌کند. میزان زمانی که به یک <bdi dir="ltr" class="odt-ltr-term">thread</bdi> اختصاص داده می‌شود به عوامل مختلفی بستگی دارد، از جمله اولویت آن، که یک مقدار پیش‌فرض دارد اما می‌تواند به صورت برنامه‌ای نیز تنظیم شود. هنگامی که یک <bdi dir="ltr" class="odt-ltr-term">thread</bdi> پردازنده را در اختیار دارد، معمولاً از آن برای تمام مدت زمان اختصاص‌یافته به خود استفاده می‌کند. با این حال، ممکن است آن را زودتر آزاد کند:</p>
+<ul>
+  <li>با انتظار برای یک رویداد (انتظار، پیوست، تعلیق)
+  </li>
+  <li>با ورود به حالت خواب برای مدت زمان مشخصی (<bdi dir="ltr" class="odt-ltr-term">sleep</bdi>)
+  </li>
+</ul>
+
+<ol>
+  <li>یک <b>نخ <bdi dir="ltr" class="odt-ltr-term">T</bdi> </b>ابتدا توسط سازنده‌اش ایجاد می‌شود 
+  </li>
+</ol>
+
+<div class="highlight"><pre><span></span><code><a id="__codelineno-10-1" name="__codelineno-10-1" href="#__codelineno-10-1"></a><span class="k">Public</span><span class="w"> </span><span class="k">Sub</span><span class="w"> </span><span class="nf">New</span><span class="p">(</span><span class="k">ByVal</span><span class="w"> </span><span class="n">start</span><span class="w"> </span><span class="ow">As</span><span class="w"> </span><span class="n">ThreadStart</span><span class="p">)</span>
+</code></pre></div>
+<p><bdi dir="ltr" class="odt-ltr-term">ThreadStart</bdi> از نوع <bdi dir="ltr" class="odt-ltr-term">delegate</bdi> است و پروتوتایپ یک تابع بدون پارامتر را تعریف می‌کند:</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-11-1" name="__codelineno-11-1" href="#__codelineno-11-1"></a><span class="k">Public</span><span class="w"> </span><span class="k">Delegate</span><span class="w"> </span><span class="k">Sub</span><span class="w"> </span><span class="nf">ThreadStart</span><span class="p">()</span>
+</code></pre></div>
+<p>یک ساخت معمولی به شرح زیر است:</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-12-1" name="__codelineno-12-1" href="#__codelineno-12-1"></a><span class="kd">dim</span><span class="w"> </span><span class="nv">T</span><span class="w"> </span><span class="n">as</span><span class="w"> </span><span class="n">Thread</span><span class="o">=</span><span class="k">new</span><span class="w"> </span><span class="n">Thread</span><span class="p">(</span><span class="k">new</span><span class="w"> </span><span class="n">ThreadStart</span><span class="p">(</span><span class="n">run</span><span class="p">))</span><span class="err">;</span>
+</code></pre></div>
+<p>تابع run که به‌عنوان پارامتر ارسال می‌شود، هنگام راه‌اندازی نخ اجرا خواهد شد.</p>
+<ol>
+  <li>اجرای نخ <bdi dir="ltr" class="odt-ltr-term">T</bdi> توسط <b><bdi dir="ltr" class="odt-ltr-term">T.Start</bdi>()</b> آغاز می‌شود: تابع [run] که به کانستراکتور <bdi dir="ltr" class="odt-ltr-term">T</bdi> پاس داده شده است، سپس توسط تار <bdi dir="ltr" class="odt-ltr-term">T</bdi> اجرا خواهد شد. برنامه‌ای که دستور <bdi dir="ltr" class="odt-ltr-term">T.start</bdi>() را اجرا می‌کند، منتظر پایان کار تار <bdi dir="ltr" class="odt-ltr-term">T</bdi> نمی‌ماند: بلافاصله به دستور بعدی می‌رود. بنابراین ما دو وظیفه داریم که به‌طور موازی در حال اجرا هستند. آن‌ها اغلب باید بتوانند با یکدیگر ارتباط برقرار کنند تا پیشرفت کار مشترک را پیگیری کنند. این مسئله، مشکل همگام‌سازی رشته‌ها است.
+  </li>
+</ol>
+
+<ol>
+  <li>پس از راه‌اندازی، وظیفه <bdi dir="ltr" class="odt-ltr-term">thread</bdi> به‌صورت مستقل اجرا می‌شود. این وظیفه زمانی متوقف می‌شود که تابع <bdi dir="ltr" class="odt-ltr-term">start</bdi> که در حال اجرای آن است، کار خود را به پایان رساند.
+  </li>
+</ol>
+
+<ol>
+  <li>می‌توان سیگنال‌های خاصی را به وظیفه <bdi dir="ltr" class="odt-ltr-term">T</bdi> ارسال کرد:
+    <ol>
+      <li><b>تابع <bdi dir="ltr" class="odt-ltr-term">T.Suspend</bdi>() </b>به آن می‌گوید که موقتاً مکث کند
+      </li>
+      <li><b>تابع <bdi dir="ltr" class="odt-ltr-term">T.Resume</bdi>() </b>به آن می‌گوید کارش را از سر گیرد
+      </li>
+      <li><b><bdi dir="ltr" class="odt-ltr-term">T.Abort</bdi>() </b>به آن می‌گوید که به‌طور دائم متوقف شود
+      </li>
+    </ol>
+  </li>
+</ol>
+
+<ol>
+  <li>ما همچنین می‌توانیم با استفاده از <b><bdi dir="ltr" class="odt-ltr-term">T.join</bdi>()</b> منتظر پایان اجرای آن بمانیم. این یک دستور مسدودکننده است: برنامه‌ای که آن را اجرا می‌کند تا زمانی که وظیفه <bdi dir="ltr" class="odt-ltr-term">T</bdi> کار خود را به پایان نرساند، مسدود می‌ماند. این یک روش همگام‌سازی است.
+  </li>
+</ol>
+
+<p>بیایید برنامه زیر را بررسی کنیم:</p>
+<div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-vb.net">
+<span class="odt-code-line"><span class="odt-code-line-content">&#x27; گزینه‌ها</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">Option</span> <span style="color:#0000ff">Strict</span> <span style="color:#0000ff">On</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">Option</span> <span style="color:#0000ff">Explicit</span> <span style="color:#0000ff">On</span> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">&#x27; فضاهای نام</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">Imports</span> System</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">Imports</span> System.Threading</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">Module</span> thread2</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#0000ff">Public</span> <span style="color:#0000ff">Sub</span> Main()</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        &#x27; ابتدایی‌سازی نخ جاری</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#0000ff">Dim</span> main <span style="color:#0000ff">As</span> Thread = Thread.CurrentThread</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        &#x27; اعطای نام به نخ</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        main.Name = &quot;main&quot;</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        &#x27; ایجاد نخ‌های اجرایی</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#0000ff">Dim</span> tâches(4) <span style="color:#0000ff">As</span> Thread</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#0000ff">Dim</span> i <span style="color:#0000ff">As</span> <span style="color:#0000ff">Integer</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#0000ff">For</span> i = 0 <span style="color:#0000ff">To</span> tâches.Length - 1</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">            &#x27; ایجاد نخ i</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">            tâches(i) = <span style="color:#0000ff">New</span> Thread(<span style="color:#0000ff">New</span> ThreadStart(<span style="color:#0000ff">AddressOf</span> affiche))</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">            &#x27; تنظیم نام نخ</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">            tâches(i).Name = &quot;tache_&quot; &amp; i</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">            &#x27; راه‌اندازی نخ i</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">            tâches(i).Start()</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#0000ff">Next</span> i</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        &#x27; پایان main</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        Console.Out.WriteLine((&quot;fin du thread &quot; + main.Name))</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#0000ff">End</span> <span style="color:#0000ff">Sub</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#0000ff">Public</span> <span style="color:#0000ff">Sub</span> affiche()</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        &#x27; نمایش شروع اجرا</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        Console.Out.WriteLine((&quot;Début d&#x27;exécution de la méthode affiche dans le Thread &quot; + Thread.CurrentThread.Name + &quot; : &quot; + DateTime.Now.ToString(&quot;hh:mm:ss&quot;)))</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        &#x27; خواب برای ۱ ثانیه</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        Thread.Sleep(1000)</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        &#x27;پایان اجرای نمایش داده شد</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        Console.Out.WriteLine((&quot;Fin d&#x27;exécution de la méthode affiche dans le Thread &quot; + Thread.CurrentThread.Name + &quot; : &quot; + DateTime.Now.ToString(&quot;hh:mm:ss&quot;)))</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#0000ff">End</span> <span style="color:#0000ff">Sub</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">End</span> <span style="color:#0000ff">Module</span></span></span>
+</code></pre></div>
+
+<p>رشته اصلی که تابع <bdi dir="ltr" class="odt-ltr-term">Main</bdi> را اجرا می‌کند، پنج رشته دیگر ایجاد می‌کند که وظیفه اجرای متد استاتیک <bdi dir="ltr" class="odt-ltr-term">affiche</bdi> را بر عهده دارند. نتایج به شرح زیر است:</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-13-1" name="__codelineno-13-1" href="#__codelineno-13-1"></a>dos&gt;thread2
+<a id="__codelineno-13-2" name="__codelineno-13-2" href="#__codelineno-13-2"></a>fin du thread main
+<a id="__codelineno-13-3" name="__codelineno-13-3" href="#__codelineno-13-3"></a>Début d&#39;exécution de la méthode affiche dans le Thread tache_0 : 05:27:53
+<a id="__codelineno-13-4" name="__codelineno-13-4" href="#__codelineno-13-4"></a>Début d&#39;exécution de la méthode affiche dans le Thread tache_1 : 05:27:53
+<a id="__codelineno-13-5" name="__codelineno-13-5" href="#__codelineno-13-5"></a>Début d&#39;exécution de la méthode affiche dans le Thread tache_2 : 05:27:53
+<a id="__codelineno-13-6" name="__codelineno-13-6" href="#__codelineno-13-6"></a>Début d&#39;exécution de la méthode affiche dans le Thread tache_3 : 05:27:53
+<a id="__codelineno-13-7" name="__codelineno-13-7" href="#__codelineno-13-7"></a>Début d&#39;exécution de la méthode affiche dans le Thread tache_4 : 05:27:53
+<a id="__codelineno-13-8" name="__codelineno-13-8" href="#__codelineno-13-8"></a>Fin d&#39;exécution de la méthode affiche dans le Thread tache_0 : 05:27:54
+<a id="__codelineno-13-9" name="__codelineno-13-9" href="#__codelineno-13-9"></a>Fin d&#39;exécution de la méthode affiche dans le Thread tache_1 : 05:27:54
+<a id="__codelineno-13-10" name="__codelineno-13-10" href="#__codelineno-13-10"></a>Fin d&#39;exécution de la méthode affiche dans le Thread tache_2 : 05:27:54
+<a id="__codelineno-13-11" name="__codelineno-13-11" href="#__codelineno-13-11"></a>Fin d&#39;exécution de la méthode affiche dans le Thread tache_3 : 05:27:54
+<a id="__codelineno-13-12" name="__codelineno-13-12" href="#__codelineno-13-12"></a>Fin d&#39;exécution de la méthode affiche dans le Thread tache_4 : 05:27:54
+</code></pre></div>
+<p>این نتایج بسیار آموزنده هستند:</p>
+<ul>
+  <li>اولاً، می‌توانیم ببینیم که شروع اجرای یک رشته مسدودکننده نیست. متد <bdi dir="ltr" class="odt-ltr-term">Main</bdi> اجرای پنج رشته را به‌طور موازی آغاز کرد و اجرای خود را قبل از آن‌ها به پایان رساند. عملیات
+  </li>
+</ul>
+
+<div class="highlight"><pre><span></span><code><a id="__codelineno-14-1" name="__codelineno-14-1" href="#__codelineno-14-1"></a>             &#39; راه‌اندازی نخ i
+<a id="__codelineno-14-2" name="__codelineno-14-2" href="#__codelineno-14-2"></a>            tâches(i).Start()
+</code></pre></div>
+<p>اجرای نخ <code>tâches[i]</code> را آغاز می‌کند، اما پس از انجام این کار، اجرای برنامه بلافاصله با دستور بعدی ادامه می‌یابد و منتظر پایان کار نخ نمی‌ماند.</p>
+<ul>
+  <li>تمام رشته‌های ایجاد شده باید متد <bdi dir="ltr" class="odt-ltr-term">affiche</bdi> را اجرا کنند. ترتیب اجرا غیرقابل پیش‌بینی است. اگرچه در این مثال، به نظر می‌رسد ترتیب اجرا از ترتیب درخواست‌های اجرا پیروی می‌کند، اما نمی‌توان از این موضوع نتیجه‌گیری کلی کرد. سیستم‌عامل در اینجا دارای ۶ نخ و یک پردازنده است. این سیستم پردازنده را بر اساس قوانین خود به این ۶ نخ تخصیص خواهد داد.
+  </li>
+  <li>نتایج، خروجی متد <bdi dir="ltr" class="odt-ltr-term">Sleep</bdi> را نشان می‌دهند. در این مثال، تِرد 0 اولین تِردی است که متد <bdi dir="ltr" class="odt-ltr-term">affiche</bdi> را اجرا می‌کند. پیام شروع اجرا نمایش داده می‌شود، و پس از آن متد <bdi dir="ltr" class="odt-ltr-term">Sleep</bdi> اجرا می‌شود که آن را برای ۱ ثانیه معلق می‌کند. سپس پردازنده را از دست می‌دهد و در اختیار یک رشته دیگر قرار می‌گیرد. این مثال نشان می‌دهد که این رشته ۱ است که آن را به دست می‌آورد. رشته ۱ نیز مانند سایر رشته‌ها، همین توالی را دنبال می‌کند. هنگامی که دوره خواب یک ثانیه‌ای رشته ۰ به پایان می‌رسد، اجرای آن می‌تواند از سر گرفته شود. سیستم پردازنده را به آن اختصاص می‌دهد و می‌تواند اجرای متد <bdi dir="ltr" class="odt-ltr-term">affiche</bdi> را به پایان برساند.
+  </li>
+</ul>
+
+<p>بیایید برنامه خود را برای خاتمه دادن به متد <bdi dir="ltr" class="odt-ltr-term">Main</bdi> با دستورالعمل‌های زیر اصلاح کنیم:</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-15-1" name="__codelineno-15-1" href="#__codelineno-15-1"></a>         &#39; پایان برنامهٔ اصلی
+<a id="__codelineno-15-2" name="__codelineno-15-2" href="#__codelineno-15-2"></a>        Console.Out.WriteLine((&quot;fin du thread &quot; + main.Name))
+<a id="__codelineno-15-3" name="__codelineno-15-3" href="#__codelineno-15-3"></a>        Environment.Exit(0)
+</code></pre></div>
+<p>اجرای برنامه جدید خروجی زیر را تولید می‌کند:</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-16-1" name="__codelineno-16-1" href="#__codelineno-16-1"></a>fin du thread main
+</code></pre></div>
+<p>رشته‌هایی که توسط تابع <bdi dir="ltr" class="odt-ltr-term">Main</bdi> ایجاد شده‌اند، اجرا نمی‌شوند. این دستور است</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-17-1" name="__codelineno-17-1" href="#__codelineno-17-1"></a>        Environment.Exit(0)
+</code></pre></div>
+<p>که باعث این امر می‌شود: این تابع تمام نخ‌های برنامه را متوقف می‌کند، نه فقط نخ <bdi dir="ltr" class="odt-ltr-term">Main.</bdi> راه حل این مشکل این است که متد <bdi dir="ltr" class="odt-ltr-term">Main</bdi> منتظر تمام شدن اجرای نخ‌هایی که ایجاد کرده باشد، قبل از اینکه خود متوقف شود. این کار را می‌توان با استفاده از متد <bdi dir="ltr" class="odt-ltr-term">Join</bdi> از کلاس <bdi dir="ltr" class="odt-ltr-term">Thread</bdi> انجام داد:</p>
+<div class="odt-code-rich" data-linenums="false" style="counter-reset: odtline 0;"><pre><code class="language-text">
+<span class="odt-code-line"><span class="odt-code-line-content">         &#x27; انتظار برای پایان اجرای همه رشته‌ها</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#0000ff">For</span> i = 0 <span style="color:#0000ff">To</span> tâches.Length - 1</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">            &#x27; منتظر پایان اجرای نخ i</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">            tâches(i).Join()</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#0000ff">Next</span> i        &#x27;for</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">         &#x27;پایان برنامه اصلی</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        Console.Out.WriteLine((&quot;fin du thread &quot; + main.Name))</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        Environment.Exit(0)</span></span>
+</code></pre></div>
+
+<p>این نتایج زیر را می‌دهد:</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-18-1" name="__codelineno-18-1" href="#__codelineno-18-1"></a>Début d&#39;exécution de la méthode affiche dans le Thread tache_1 : 05:34:48
+<a id="__codelineno-18-2" name="__codelineno-18-2" href="#__codelineno-18-2"></a>Début d&#39;exécution de la méthode affiche dans le Thread tache_2 : 05:34:48
+<a id="__codelineno-18-3" name="__codelineno-18-3" href="#__codelineno-18-3"></a>Début d&#39;exécution de la méthode affiche dans le Thread tache_3 : 05:34:48
+<a id="__codelineno-18-4" name="__codelineno-18-4" href="#__codelineno-18-4"></a>Début d&#39;exécution de la méthode affiche dans le Thread tache_4 : 05:34:48
+<a id="__codelineno-18-5" name="__codelineno-18-5" href="#__codelineno-18-5"></a>Début d&#39;exécution de la méthode affiche dans le Thread tache_0 : 05:34:48
+<a id="__codelineno-18-6" name="__codelineno-18-6" href="#__codelineno-18-6"></a>Fin d&#39;exécution de la méthode affiche dans le Thread tache_2 : 05:34:50
+<a id="__codelineno-18-7" name="__codelineno-18-7" href="#__codelineno-18-7"></a>Fin d&#39;exécution de la méthode affiche dans le Thread tache_1 : 05:34:50
+<a id="__codelineno-18-8" name="__codelineno-18-8" href="#__codelineno-18-8"></a>Fin d&#39;exécution de la méthode affiche dans le Thread tache_3 : 05:34:50
+<a id="__codelineno-18-9" name="__codelineno-18-9" href="#__codelineno-18-9"></a>Fin d&#39;exécution de la méthode affiche dans le Thread tache_0 : 05:34:50
+<a id="__codelineno-18-10" name="__codelineno-18-10" href="#__codelineno-18-10"></a>Fin d&#39;exécution de la méthode affiche dans le Thread tache_4 : 05:34:50
+<a id="__codelineno-18-11" name="__codelineno-18-11" href="#__codelineno-18-11"></a>fin du thread main
+</code></pre></div>
+<h2 id="83">8.3. <span style="color: #4f81bd">اهمیت رشته‌ها</span></h2>
+<p>اکنون که وجود یک نخ پیش‌فرض – نخی که متد <bdi dir="ltr" class="odt-ltr-term">Main</bdi> را اجرا می‌کند – را برجسته کرده‌ایم و می‌دانیم چگونه نخ‌های دیگری ایجاد کنیم، بیایید مزایای نخ‌ها را برای خود در نظر بگیریم و دلیل بحث در مورد آن‌ها در اینجا را بررسی کنیم. نوعی از برنامه‌ها وجود دارد که برای استفاده از نخ‌ها بسیار مناسب است: برنامه‌های مشتری-سرور در اینترنت. در چنین برنامه‌ای، یک سرور واقع در ماشینی <bdi dir="ltr" class="odt-ltr-term">S1</bdi> به درخواست‌های کلاینت‌هایی که در ماشین‌های راه دور <bdi dir="ltr" class="odt-ltr-term">C1</bdi>، <bdi dir="ltr" class="odt-ltr-term">C2</bdi>، …، <bdi dir="ltr" class="odt-ltr-term">Cn</bdi> قرار دارند، پاسخ می‌دهد.</p>
+<table dir="rtl" class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td dir="rtl" style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: right;"><img src="images/10000000000003C300000142887AC200.png" width="482" height="161" style="display:inline-block; margin:4px;width:12.741cm;height:4.26cm;" class="odt-zoomable" data-zoom-src="images/10000000000003C300000142887AC200.png" /></td></tr></table>
+
+<p>ما هر روز از برنامه‌های اینترنتی که از این الگو پیروی می‌کنند استفاده می‌کنیم: سرویس‌های وب، ایمیل، گشت‌وگذار در انجمن‌ها، انتقال فایل و غیره. در نمودار بالا، سرور <bdi dir="ltr" class="odt-ltr-term">S1</bdi> باید همزمان به کلاینت‌های <bdi dir="ltr" class="odt-ltr-term">Ci</bdi> خدمت‌رسانی کند. اگر مثال سرور <bdi dir="ltr" class="odt-ltr-term">FTP</bdi> (پروتکل انتقال فایل) را که فایل‌ها را به مشتریان خود تحویل می‌دهد در نظر بگیریم، می‌دانیم که انتقال یک فایل گاهی اوقات می‌تواند چندین ساعت طول بکشد. البته، این که یک مشتری به مدت طولانی سرور را به انحصار خود درآورد، منتفی است. آنچه معمولاً انجام می‌شود این است که سرور به ازای تعداد مشتریان، به همان تعداد نخ اجرایی (<bdi dir="ltr" class="odt-ltr-term">thread</bdi>) ایجاد کند. سپس هر نخ مسئول رسیدگی به یک مشتری خاص است. از آنجایی که پردازنده به صورت چرخه‌ای بین تمام نخ‌های فعال روی دستگاه به اشتراک گذاشته می‌شود، سرور زمان کمی را با هر مشتری صرف می‌کند و بدین ترتیب تضمین می‌کند که خدمات به طور همزمان ارائه می‌شوند.</p>
+<table dir="rtl" class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td dir="rtl" style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: right;"><img src="images/10000000000003F0000002123A8BF4BB.png" width="504" height="265" style="display:inline-block; margin:4px;width:13.335cm;height:7.011cm;" class="odt-zoomable" data-zoom-src="images/10000000000003F0000002123A8BF4BB.png" /></td></tr></table>
+
+<h2 id="84">8.4. <span style="color: #4f81bd">دسترسی به منابع مشترک</span></h2>
+<p>در مثال کلاینت-سرور فوق، هر تار (<bdi dir="ltr" class="odt-ltr-term">thread</bdi>) عمدتاً به طور مستقل به یک کلاینت خدمت می‌کند. با این حال، تارها ممکن است برای ارائه خدمتی که کلاینتشان درخواست کرده است، به ویژه هنگام دسترسی به منابع مشترک، نیاز به همکاری داشته باشند. نمودار بالا یادآور باجه‌های یک اداره بزرگ دولتی، مانند اداره پست، است که در آن در هر باجه یک کارمند به مشتری خدمت‌رسانی می‌کند. فرض کنید که این کارمندان گهگاه نیاز دارند از اسناد ارسالی مشتریانشان کپی بگیرند و تنها یک دستگاه کپی وجود دارد. دو کارمند نمی‌توانند همزمان از دستگاه فتوکپی استفاده کنند. اگر کارمند i متوجه شود که دستگاه فتوکپی توسط کارمند j در حال استفاده است، باید منتظر بماند. این وضعیت به عنوان دسترسی به یک منبع مشترک شناخته می‌شود و مدیریت آن در محاسبات بسیار پیچیده است. مثال زیر را در نظر بگیرید:</p>
+<ul>
+  <li>یک برنامه n نخ ایجاد می‌کند، که در آن n به‌عنوان یک پارامتر ارسال می‌شود
+  </li>
+  <li>منبع مشترک یک شمارنده است که باید توسط هر نخ تولیدشده افزایش یابد.
+  </li>
+  <li>در پایان برنامه، مقدار شمارنده نمایش داده می‌شود. بنابراین باید n را پیدا کنیم.
+  </li>
+</ul>
+
+<p>برنامه به شرح زیر است:</p>
+<div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-vb.net">
+<span class="odt-code-line"><span class="odt-code-line-content">&#x27; گزینه‌ها</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">Option</span> <span style="color:#0000ff">Explicit</span> <span style="color:#0000ff">On</span> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">Option</span> <span style="color:#0000ff">Strict</span> <span style="color:#0000ff">On</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">&#x27; استفاده از رشته‌ها</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">Imports</span> System</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">Imports</span> System.Threading</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">Public</span> <span style="color:#0000ff">Class</span> thread3</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    &#x27; متغیرهای کلاس</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#0000ff">Private</span> <span style="color:#0000ff">Shared</span> cptrThreads <span style="color:#0000ff">As</span> <span style="color:#0000ff">Integer</span> = 0</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#0000ff">Public</span> <span style="color:#0000ff">Overloads</span> <span style="color:#0000ff">Shared</span> <span style="color:#0000ff">Sub</span> Main(<span style="color:#0000ff">ByVal</span> args() <span style="color:#0000ff">As</span> [String])</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        &#x27;راهنمای کاربر</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#0000ff">Const</span> syntaxe <span style="color:#0000ff">As</span> <span style="color:#0000ff">String</span> = &quot;pg nbThreads&quot;</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#0000ff">Const</span> nbMaxThreads <span style="color:#0000ff">As</span> <span style="color:#0000ff">Integer</span> = 100</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        &#x27;بررسی تعداد آرگومان‌ها</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#0000ff">If</span> args.Length &lt;&gt; 1 <span style="color:#0000ff">Then</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">            &#x27; خطا</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">            Console.Error.WriteLine(syntaxe)</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">            &#x27; پایان‌یافتن</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">            Environment.Exit(1)</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#0000ff">End</span> <span style="color:#0000ff">If</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        &#x27; بررسی کیفیت آرگومان</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#0000ff">Dim</span> nbThreads <span style="color:#0000ff">As</span> <span style="color:#0000ff">Integer</span> = 0</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#0000ff">Try</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">            nbThreads = <span style="color:#0000ff">Integer</span>.Parse(args(0))</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">            <span style="color:#0000ff">If</span> nbThreads &lt; 1 <span style="color:#0000ff">Or</span> nbThreads &gt; nbMaxThreads <span style="color:#0000ff">Then</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">                <span style="color:#0000ff">Throw</span> <span style="color:#0000ff">New</span> Exception</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">            <span style="color:#0000ff">End</span> <span style="color:#0000ff">If</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#0000ff">Catch</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">            &#x27; خطا</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">            Console.Error.WriteLine(&quot;Nombre de threads incorrect (entre 1 et &quot; &amp; nbMaxThreads &amp; &quot;)&quot;)</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">            &#x27;پایان</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">            Environment.Exit(2)</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#0000ff">End</span> <span style="color:#0000ff">Try</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        &#x27; ایجاد و تولید نخ</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#0000ff">Dim</span> threads(nbThreads - 1) <span style="color:#0000ff">As</span> Thread</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#0000ff">Dim</span> i <span style="color:#0000ff">As</span> <span style="color:#0000ff">Integer</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#0000ff">For</span> i = 0 <span style="color:#0000ff">To</span> nbThreads - 1</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">            &#x27; ایجاد</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">            threads(i) = <span style="color:#0000ff">New</span> Thread(<span style="color:#0000ff">New</span> ThreadStart(<span style="color:#0000ff">AddressOf</span> incrémente))</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">            &#x27; نام‌گذاری</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">            threads(i).Name = &quot;tache_&quot; &amp; i</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">            &#x27; راه‌اندازی</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">            threads(i).Start()</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#0000ff">Next</span> i</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        &#x27; انتظار برای پایان یافتن نخ‌ها</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#0000ff">For</span> i = 0 <span style="color:#0000ff">To</span> nbThreads - 1</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">            threads(i).Join()</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#0000ff">Next</span> i        <span style="font-weight:bold;color:#ff0000">&#x27; affichage compteur</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        Console.Out.WriteLine((&quot;Nombre de threads générés : &quot; &amp; cptrThreads))</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#0000ff">End</span> <span style="color:#0000ff">Sub</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#0000ff">Public</span> <span style="color:#0000ff">Shared</span> <span style="color:#0000ff">Sub</span> incrémente()</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        &#x27; شمارش رشته‌ها را افزایش می‌دهد</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        &#x27; شمارندهٔ خواندن</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#0000ff">Dim</span> valeur <span style="color:#0000ff">As</span> <span style="color:#0000ff">Integer</span> = cptrThreads</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        &#x27; ردیابی</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        Console.Out.WriteLine((&quot;A &quot; + DateTime.Now.ToString(&quot;hh:mm:ss&quot;) &amp; &quot;, le thread &quot; &amp; Thread.CurrentThread.Name &amp; &quot; a lu la valeur du compteur : &quot; &amp; cptrThreads))</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        &#x27; در حال انتظار</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        Thread.Sleep(1000)</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        &#x27; افزایش شمارنده</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        cptrThreads = valeur + 1</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        &#x27; نظارت</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        Console.Out.WriteLine((&quot;A &quot; &amp; DateTime.Now.ToString(&quot;hh:mm:ss&quot;) &amp; &quot;, le thread &quot; &amp; Thread.CurrentThread.Name &amp; &quot; a écrit la valeur du compteur : &quot; &amp; cptrThreads))</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#0000ff">End</span> <span style="color:#0000ff">Sub</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">End</span> <span style="color:#0000ff">Class</span></span></span>
+</code></pre></div>
+
+<p>ما روی بخش تولید نخ که قبلاً پوشش داده‌ایم، تمرکز نمی‌کنیم. در عوض، بیایید روی متد <bdi dir="ltr" class="odt-ltr-term">incrémente</bdi> تمرکز کنیم که توسط هر نخ برای افزایش شمارندهٔ ایستا <bdi dir="ltr" class="odt-ltr-term">cptrThreads</bdi> استفاده می‌شود.</p>
+<ol>
+  <li>شمارنده خوانده می‌شود
+  </li>
+  <li>رشته به مدت ۱ ثانیه متوقف می‌شود. بنابراین کنترل پردازنده را از دست می‌دهد
+  </li>
+  <li>شمارنده افزایش می‌یابد
+  </li>
+</ol>
+
+<p>مرحله ۲ تنها برای مجبور کردن نخ به از دست دادن پردازنده وجود دارد. سپس پردازنده به نخ دیگری واگذار می‌شود. در عمل، هیچ تضمینی وجود ندارد که یک نخ بین لحظه‌ای که شمارنده را می‌خواند و لحظه‌ای که آن را افزایش می‌دهد، قطع نشود. این خطر وجود دارد که پردازنده بین لحظه‌ای که مقدار شمارنده خوانده می‌شود و لحظه‌ای که مقدار آن با افزایش ۱ نوشته می‌شود، از دست برود. در واقع، عملیات افزایش شامل چندین دستور پایه در سطح پردازنده است که ممکن است قطع شوند. بنابراین، مرحله ۲ که شامل یک خواب یک ثانیه‌ای است، تنها برای سامان‌دهی این خطر وجود دارد. نتایج حاصل به شرح زیر است:</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-19-1" name="__codelineno-19-1" href="#__codelineno-19-1"></a>dos&gt;thread3 5
+<a id="__codelineno-19-2" name="__codelineno-19-2" href="#__codelineno-19-2"></a>A 05:44:34, le thread tache_0 a lu la valeur du compteur : 0
+<a id="__codelineno-19-3" name="__codelineno-19-3" href="#__codelineno-19-3"></a>A 05:44:34, le thread tache_1 a lu la valeur du compteur : 0
+<a id="__codelineno-19-4" name="__codelineno-19-4" href="#__codelineno-19-4"></a>A 05:44:34, le thread tache_2 a lu la valeur du compteur : 0
+<a id="__codelineno-19-5" name="__codelineno-19-5" href="#__codelineno-19-5"></a>A 05:44:34, le thread tache_3 a lu la valeur du compteur : 0
+<a id="__codelineno-19-6" name="__codelineno-19-6" href="#__codelineno-19-6"></a>A 05:44:34, le thread tache_4 a lu la valeur du compteur : 0
+<a id="__codelineno-19-7" name="__codelineno-19-7" href="#__codelineno-19-7"></a>A 05:44:35, le thread tache_0 a écrit la valeur du compteur : 1
+<a id="__codelineno-19-8" name="__codelineno-19-8" href="#__codelineno-19-8"></a>A 05:44:35, le thread tache_1 a écrit la valeur du compteur : 1
+<a id="__codelineno-19-9" name="__codelineno-19-9" href="#__codelineno-19-9"></a>A 05:44:35, le thread tache_2 a écrit la valeur du compteur : 1
+<a id="__codelineno-19-10" name="__codelineno-19-10" href="#__codelineno-19-10"></a>A 05:44:35, le thread tache_3 a écrit la valeur du compteur : 1
+<a id="__codelineno-19-11" name="__codelineno-19-11" href="#__codelineno-19-11"></a>A 05:44:35, le thread tache_4 a écrit la valeur du compteur : 1
+<a id="__codelineno-19-12" name="__codelineno-19-12" href="#__codelineno-19-12"></a>Nombre de threads générés : 1
+</code></pre></div>
+<p>با نگاه به این نتایج، واضح است که چه اتفاقی می‌افتد:</p>
+<ul>
+  <li>یک نخ اول شمارنده را می‌خواند. مقدار 0 را می‌یابد.
+  </li>
+  <li>برای ۱ ثانیه متوقف می‌شود و در نتیجه پردازنده را آزاد می‌کند
+  </li>
+  <li>سپس نخ دوم <bdi dir="ltr" class="odt-ltr-term">CPU</bdi> را تصاحب می‌کند و مقدار شمارنده را می‌خواند. هنوز 0 است، زیرا نخ قبلی هنوز آن را افزایش نداده است. آن هم به مدت 1 ثانیه مکث می‌کند.
+  </li>
+  <li>در ۱ ثانیه، هر ۵ نخ فرصت اجرا پیدا می‌کنند و همگی مقدار ۰ را می‌خوانند.
+  </li>
+  <li>وقتی یکی پس از دیگری بیدار می‌شوند، مقداری را که خوانده‌اند (مقدار ۰) افزایش داده و عدد ۱ را در شمارنده ثبت می‌کنند، همانطور که در برنامه اصلی (<bdi dir="ltr" class="odt-ltr-term">Main</bdi>) تأیید شده است.
+  </li>
+</ul>
+
+<p>مشکل از کجا ناشی می‌شود؟ نخ دوم یک مقدار نادرست خواند زیرا نخ اول قبل از تکمیل وظیفه‌اش، یعنی به‌روزرسانی شمارنده در پنجره، متوقف شده بود. این ما را به مفهوم منبع بحرانی و بخش بحرانی در یک برنامه می‌رساند: </p>
+<ul>
+  <li>منبع بحرانی منبعی است که در هر لحظه تنها یک نخ می‌تواند آن را در اختیار داشته باشد. در اینجا، منبع بحرانی، شمارنده است. 
+  </li>
+  <li>بخش بحرانی یک برنامه، دنباله‌ای از دستورالعمل‌ها در جریان اجرای یک نخ است که در طی آن به یک منبع بحرانی دسترسی پیدا می‌کند. ما باید اطمینان حاصل کنیم که در طول این بخش بحرانی، تنها همان نخ به منبع دسترسی داشته باشد.
+  </li>
+</ul>
+
+<h2 id="85">8.5. <span style="color: #4f81bd">دسترسی انحصاری به یک منبع مشترک</span></h2>
+<p>در مثال ما، بخش بحرانی کدی است که بین خواندن شمارنده و نوشتن مقدار جدید آن قرار دارد:</p>
+<div class="odt-code-rich" data-linenums="false" style="counter-reset: odtline 0;"><pre><code class="language-vbscript">
+<span class="odt-code-line"><span class="odt-code-line-content">         &#x27; قرائت کنتور</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#0000ff">Dim</span> valeur <span style="color:#0000ff">As</span> <span style="color:#0000ff">Integer</span> = cptrThreads</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        &#x27;در انتظار</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        Thread.Sleep(1000)</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        &#x27; افزایش شمارنده</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        cptrThreads = valeur + 1</span></span>
+</code></pre></div>
+
+<p>برای اجرای این کد، باید تضمین شود که یک نخ تنها نخ در حال اجرا باشد. ممکن است این نخ متوقف شود، اما در حالی که متوقف است، هیچ نخ دیگری نباید بتواند همان کد را اجرا کند. پلتفرم .<bdi dir="ltr" class="odt-ltr-term">NET</bdi> چندین ابزار برای تضمین دسترسی تک‌نخی به بخش‌های حیاتی کد ارائه می‌دهد. ما از کلاس <strong><bdi dir="ltr" class="odt-ltr-term">Mutex</bdi></strong> استفاده خواهیم کرد:</p>
+<p><img src="images/1000000000000227000000D09EE4EEDC.png" width="551" height="208" style="width:14.577cm;height:5.503cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/1000000000000227000000D09EE4EEDC.png" /></p>
+<p>در اینجا، ما فقط از سازندها و متدهای زیر استفاده خواهیم کرد:</p>
+<table dir="rtl" class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td dir="rtl" style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: right;"><div markdown="block">
+<div class="highlight"><pre><span></span><code><a id="__codelineno-20-1" name="__codelineno-20-1" href="#__codelineno-20-1"></a>public Mutex()
+</code></pre></div>
+</div></td><td dir="rtl" style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: right;"><div style="margin:0 0 0.5em 0">یک شیء همگام‌سازی <bdi dir="ltr" class="odt-ltr-term">M</bdi> ایجاد می‌کند</div></td></tr><tr><td dir="rtl" style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: right;"><div markdown="block">
+<div class="highlight"><pre><span></span><code><a id="__codelineno-21-1" name="__codelineno-21-1" href="#__codelineno-21-1"></a>public bool WaitOne()
+</code></pre></div>
+</div></td><td dir="rtl" style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: right;"><div style="margin:0 0 0.5em 0">رشته‌ی <bdi dir="ltr" class="odt-ltr-term">T1</bdi> که عملیات <bdi dir="ltr" class="odt-ltr-term">M.WaitOne</bdi>() را اجرا می‌کند، مالکیت شیء همگام‌سازی <bdi dir="ltr" class="odt-ltr-term">M</bdi> را درخواست می‌کند. اگر مایتکس <bdi dir="ltr" class="odt-ltr-term">M</bdi> توسط هیچ رشته‌ای در دست گرفته نشده باشد (که در ابتدا همین‌طور است)، به نخ <bdi dir="ltr" class="odt-ltr-term">T1</bdi> که آن را درخواست کرده است، «اعطا» می‌شود. اگر کمی بعد، نخی <bdi dir="ltr" class="odt-ltr-term">T2</bdi> همان عملیات را امتحان کند، مسدود خواهد شد. این به این دلیل است که یک موتکس در هر لحظه فقط می‌تواند متعلق به یک نخ باشد. هنگامی که نخ <bdi dir="ltr" class="odt-ltr-term">T1</bdi> موتکس <bdi dir="ltr" class="odt-ltr-term">M</bdi> را که در اختیار دارد آزاد کند، آن آزاد خواهد شد. بنابراین ممکن است چندین نخ در حین انتظار برای موتکس <bdi dir="ltr" class="odt-ltr-term">M</bdi> مسدود شوند.</div></td></tr><tr><td dir="rtl" style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: right;"><div markdown="block">
+<div class="highlight"><pre><span></span><code><a id="__codelineno-22-1" name="__codelineno-22-1" href="#__codelineno-22-1"></a>public void
+<a id="__codelineno-22-2" name="__codelineno-22-2" href="#__codelineno-22-2"></a>ReleaseMutex()
+</code></pre></div>
+</div></td><td dir="rtl" style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: right;"><div style="margin:0 0 0.5em 0">تراشه <bdi dir="ltr" class="odt-ltr-term">T1</bdi> که عملیات <bdi dir="ltr" class="odt-ltr-term">M.ReleaseMutex</bdi>() را انجام می‌دهد، مالکیت متاکس <bdi dir="ltr" class="odt-ltr-term">M.Lorsque</bdi> را واگذار می‌کند؛ تراشه <bdi dir="ltr" class="odt-ltr-term">T1</bdi> پردازنده را از دست خواهد داد، و سیستم ممکن است آن را به یکی از رشته‌هایی که منتظر <bdi dir="ltr" class="odt-ltr-term">mutex M</bdi> هستند اختصاص دهد. تنها یکی به نوبت آن را به دست می‌آورد؛ سایر رشته‌های منتظر <bdi dir="ltr" class="odt-ltr-term">M</bdi> مسدود باقی می‌مانند</div></td></tr></table>
+
+<p>یک موتکس <bdi dir="ltr" class="odt-ltr-term">M</bdi> دسترسی به یک منبع مشترک <bdi dir="ltr" class="odt-ltr-term">R</bdi> را مدیریت می‌کند. یک نخ از طریق <bdi dir="ltr" class="odt-ltr-term">M.WaitOne</bdi>() درخواست منبع <bdi dir="ltr" class="odt-ltr-term">R</bdi> را می‌کند و از طریق <bdi dir="ltr" class="odt-ltr-term">M.ReleaseMutex</bdi>() آن را آزاد می‌کند. یک بخش بحرانی کد که باید همزمان فقط توسط یک نخ اجرا شود، یک منبع مشترک است. اجرای بخش بحرانی را می‌توان به شرح زیر همگام‌سازی کرد:</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-23-1" name="__codelineno-23-1" href="#__codelineno-23-1"></a>M.WaitOne()
+<a id="__codelineno-23-2" name="__codelineno-23-2" href="#__codelineno-23-2"></a>&#39; فقط این نخ وارد اینجا می‌شود
+<a id="__codelineno-23-3" name="__codelineno-23-3" href="#__codelineno-23-3"></a>&#39;بخش بحرانی
+<a id="__codelineno-23-4" name="__codelineno-23-4" href="#__codelineno-23-4"></a>....
+<a id="__codelineno-23-5" name="__codelineno-23-5" href="#__codelineno-23-5"></a>M.ReleaseMutex()
+</code></pre></div>
+<p>که در آن <bdi dir="ltr" class="odt-ltr-term">M</bdi> یک شیء <bdi dir="ltr" class="odt-ltr-term">Mutex</bdi> است. البته، ضروری است که هرگز فراموش نکنید <bdi dir="ltr" class="odt-ltr-term">Mutex</bdi> را که دیگر مورد نیاز نیست آزاد کنید، تا نخ دیگر بتواند وارد بخش بحرانی شود؛ در غیر این صورت، نخ‌هایی که منتظر <bdi dir="ltr" class="odt-ltr-term">mutex</bdi> هستند که هرگز آزاد نمی‌شود، هرگز به پردازنده دسترسی پیدا نخواهند کرد. علاوه بر این، باید از بن‌بست (<bdi dir="ltr" class="odt-ltr-term">deadlock</bdi>)، وضعیتی که در آن دو نخ منتظر یکدیگر هستند، جلوگیری کنید. توالی رویدادهای زیر را در نظر بگیرید:</p>
+<ul>
+  <li>یک نخ <bdi dir="ltr" class="odt-ltr-term">T1</bdi> یک متکس <bdi dir="ltr" class="odt-ltr-term">M1</bdi> را برای دسترسی به یک منبع مشترک <bdi dir="ltr" class="odt-ltr-term">R1</bdi> به دست می‌آورد
+  </li>
+  <li>یک نخ <bdi dir="ltr" class="odt-ltr-term">T2</bdi> برای دسترسی به یک منبع مشترک <bdi dir="ltr" class="odt-ltr-term">R2</bdi>، یک متکس <bdi dir="ltr" class="odt-ltr-term">M2</bdi> را به دست می‌آورد.
+  </li>
+  <li>رشته <bdi dir="ltr" class="odt-ltr-term">T1</bdi> مِیتکس <bdi dir="ltr" class="odt-ltr-term">M2</bdi> را درخواست می‌کند. مسدود شده است.
+  </li>
+  <li>رشته <bdi dir="ltr" class="odt-ltr-term">T2</bdi> در حال درخواست متقابل قفل (<bdi dir="ltr" class="odt-ltr-term">mutex</bdi>) <bdi dir="ltr" class="odt-ltr-term">M1</bdi> است. این درخواست مسدود شده است.
+  </li>
+</ul>
+
+<p>در اینجا، نخ‌های <bdi dir="ltr" class="odt-ltr-term">T1</bdi> و <bdi dir="ltr" class="odt-ltr-term">T2</bdi> منتظر یکدیگر هستند. این وضعیت زمانی پیش می‌آید که رشته‌ها به دو منبع مشترک نیاز دارند: منبع <bdi dir="ltr" class="odt-ltr-term">R1</bdi> که توسط موتکس <bdi dir="ltr" class="odt-ltr-term">M1</bdi> کنترل می‌شود، و منبع <bdi dir="ltr" class="odt-ltr-term">R2</bdi> که توسط موتکس <bdi dir="ltr" class="odt-ltr-term">M2</bdi> کنترل می‌شود. یک راه‌حل ممکن این است که با استفاده از یک موتکس واحد <bdi dir="ltr" class="odt-ltr-term">M</bdi>، هر دو منبع را به‌طور همزمان درخواست کنیم. با این حال، این کار همیشه ممکن نیست، اگر، برای مثال، منجر به این شود که منبعی که به‌دست‌آوردنش پرهزینه است برای مدت طولانی درگیر شود. راه حل دیگر این است که یک تار که <bdi dir="ltr" class="odt-ltr-term">M1</bdi> را در اختیار دارد و قادر به تصاحب <bdi dir="ltr" class="odt-ltr-term">M2</bdi> نیست، برای جلوگیری از بن‌بست، <bdi dir="ltr" class="odt-ltr-term">M1</bdi> را آزاد کند. اگر آنچه را که به تازگی دیدیم بر مثال قبلی اعمال کنیم، برنامه ما به شکل زیر درمی‌آید:</p>
+<div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-vb.net">
+<span class="odt-code-line"><span class="odt-code-line-content">&#x27; گزینه‌ها</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">Option</span> <span style="color:#0000ff">Explicit</span> <span style="color:#0000ff">On</span> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">Option</span> <span style="color:#0000ff">Strict</span> <span style="color:#0000ff">On</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">&#x27; استفاده از رشته‌ها</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">Imports</span> System</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">Imports</span> System.Threading</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">Public</span> <span style="color:#0000ff">Class</span> thread4</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    &#x27; متغیرهای کلاس</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#0000ff">Private</span> <span style="color:#0000ff">Shared</span> cptrThreads <span style="color:#0000ff">As</span> <span style="color:#0000ff">Integer</span> = 0    <span style="font-weight:bold;color:#ff0000">&#x27; compteur de threads</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#0000ff">Private</span> <span style="color:#0000ff">Shared</span> autorisation <span style="color:#0000ff">As</span> Mutex</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#0000ff">Public</span> <span style="color:#0000ff">Overloads</span> <span style="color:#0000ff">Shared</span> <span style="color:#0000ff">Sub</span> Main(<span style="color:#0000ff">ByVal</span> args() <span style="color:#0000ff">As</span> [String])</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        &#x27;راهنمای کاربر</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#0000ff">Const</span> syntaxe <span style="color:#0000ff">As</span> <span style="color:#0000ff">String</span> = &quot;pg nbThreads&quot;</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#0000ff">Const</span> nbMaxThreads <span style="color:#0000ff">As</span> <span style="color:#0000ff">Integer</span> = 100</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        &#x27; بررسی تعداد آرگومان‌ها</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#0000ff">If</span> args.Length &lt;&gt; 1 <span style="color:#0000ff">Then</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">            &#x27; خطا</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">            Console.Error.WriteLine(syntaxe)</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">            &#x27; پایان‌یافتن</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">            Environment.Exit(1)</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#0000ff">End</span> <span style="color:#0000ff">If</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        &#x27; بررسی کیفیت آرگومان</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#0000ff">Dim</span> nbThreads <span style="color:#0000ff">As</span> <span style="color:#0000ff">Integer</span> = 0</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#0000ff">Try</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">            nbThreads = <span style="color:#0000ff">Integer</span>.Parse(args(0))</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">            <span style="color:#0000ff">If</span> nbThreads &lt; 1 <span style="color:#0000ff">Or</span> nbThreads &gt; nbMaxThreads <span style="color:#0000ff">Then</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">                <span style="color:#0000ff">Throw</span> <span style="color:#0000ff">New</span> Exception</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">            <span style="color:#0000ff">End</span> <span style="color:#0000ff">If</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#0000ff">Catch</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#0000ff">End</span> <span style="color:#0000ff">Try</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        &#x27; ابتدایی‌سازی مجوز دسترسی به بخش بحرانی</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        autorisation = <span style="color:#0000ff">New</span> Mutex</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        &#x27; ایجاد و تولید رشته‌ها</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#0000ff">Dim</span> threads(nbThreads) <span style="color:#0000ff">As</span> Thread</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#0000ff">Dim</span> i <span style="color:#0000ff">As</span> <span style="color:#0000ff">Integer</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#0000ff">For</span> i = 0 <span style="color:#0000ff">To</span> nbThreads - 1</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">            &#x27; ایجاد</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">            threads(i) = <span style="color:#0000ff">New</span> Thread(<span style="color:#0000ff">New</span> ThreadStart(<span style="color:#0000ff">AddressOf</span> incrémente))</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">            &#x27; نام‌گذاری</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">            threads(i).Name = &quot;tache_&quot; &amp; i</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">            &#x27; راه‌اندازی</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">            threads(i).Start()</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#0000ff">Next</span> i</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        &#x27; انتظار برای پایان یافتن نخ‌ها</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#0000ff">For</span> i = 0 <span style="color:#0000ff">To</span> nbThreads - 1</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">            threads(i).Join()</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#0000ff">Next</span> i</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        &#x27;نمایش شمارنده</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        Console.Out.WriteLine((&quot;Nombre de threads générés : &quot; &amp; cptrThreads))</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#0000ff">End</span> <span style="color:#0000ff">Sub</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#0000ff">Public</span> <span style="color:#0000ff">Shared</span> <span style="color:#0000ff">Sub</span> incrémente()</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        &#x27; شمارش رشته‌ها را افزایش می‌دهد</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        &#x27;درخواست اجازه برای ورود به بخش بحرانی</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        autorisation.WaitOne()</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        &#x27; شمارشگر خواندن</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#0000ff">Dim</span> valeur <span style="color:#0000ff">As</span> <span style="color:#0000ff">Integer</span> = cptrThreads</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        &#x27; نظارت</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        Console.Out.WriteLine((&quot;A &quot; &amp; DateTime.Now.ToString(&quot;hh:mm:ss&quot;) &amp; &quot;, le thread &quot; &amp; Thread.CurrentThread.Name &amp; &quot; a lu la valeur du compteur : &quot; &amp; cptrThreads))</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        &#x27; انتظار</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        Thread.Sleep(1000)</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        &#x27; افزایش شمارنده</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        cptrThreads = valeur + 1</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        &#x27; ردیابی</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        Console.Out.WriteLine((&quot;A &quot; &amp; DateTime.Now.ToString(&quot;hh:mm:ss&quot;) &amp; &quot;, le thread &quot; &amp; Thread.CurrentThread.Name &amp; &quot; a écrit la valeur du compteur : &quot; &amp; cptrThreads))</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        &#x27; اعطای مجوز دسترسی</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        autorisation.ReleaseMutex()</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#0000ff">End</span> <span style="color:#0000ff">Sub</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">End</span> <span style="color:#0000ff">Class</span></span></span>
+</code></pre></div>
+
+<p>نتایج به‌دست‌آمده مطابق انتظار است:</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-24-1" name="__codelineno-24-1" href="#__codelineno-24-1"></a>dos&gt;thread4 5
+<a id="__codelineno-24-2" name="__codelineno-24-2" href="#__codelineno-24-2"></a>A 05:51:10, le thread tache_0 a lu la valeur du compteur : 0
+<a id="__codelineno-24-3" name="__codelineno-24-3" href="#__codelineno-24-3"></a>A 05:51:11, le thread tache_0 a écrit la valeur du compteur : 1
+<a id="__codelineno-24-4" name="__codelineno-24-4" href="#__codelineno-24-4"></a>A 05:51:11, le thread tache_1 a lu la valeur du compteur : 1
+<a id="__codelineno-24-5" name="__codelineno-24-5" href="#__codelineno-24-5"></a>A 05:51:12, le thread tache_1 a écrit la valeur du compteur : 2
+<a id="__codelineno-24-6" name="__codelineno-24-6" href="#__codelineno-24-6"></a>A 05:51:12, le thread tache_2 a lu la valeur du compteur : 2
+<a id="__codelineno-24-7" name="__codelineno-24-7" href="#__codelineno-24-7"></a>A 05:51:13, le thread tache_2 a écrit la valeur du compteur : 3
+<a id="__codelineno-24-8" name="__codelineno-24-8" href="#__codelineno-24-8"></a>A 05:51:13, le thread tache_3 a lu la valeur du compteur : 3
+<a id="__codelineno-24-9" name="__codelineno-24-9" href="#__codelineno-24-9"></a>A 05:51:14, le thread tache_3 a écrit la valeur du compteur : 4
+<a id="__codelineno-24-10" name="__codelineno-24-10" href="#__codelineno-24-10"></a>A 05:51:14, le thread tache_4 a lu la valeur du compteur : 4
+<a id="__codelineno-24-11" name="__codelineno-24-11" href="#__codelineno-24-11"></a>A 05:51:15, le thread tache_4 a écrit la valeur du compteur : 5
+<a id="__codelineno-24-12" name="__codelineno-24-12" href="#__codelineno-24-12"></a>Nombre de threads générés : 5
+</code></pre></div>
+<h2 id="86">8.6. <span style="color: #4f81bd">همگام‌سازی مبتنی بر رویداد</span></h2>
+<p>بیایید وضعیت زیر را در نظر بگیریم که گاهی به آن سناریوی <strong>تولیدکننده-مصرف‌کننده</strong> گفته می‌شود. </p>
+<ol>
+  <li>یک آرایه داریم که برخی فرایندها (تولیدکنندگان) در آن داده‌نویسی می‌کنند و برخی دیگر (مصرف‌کنندگان) آن را می‌خوانند. 
+  </li>
+  <li>تولیدکنندگان از نظر یکدیگر برابرند اما به‌طور متقابل انحصاری عمل می‌کنند: تنها یک تولیدکننده در هر لحظه می‌تواند داده‌ها را در آرایه قرار دهد.
+  </li>
+  <li>مصرف‌کنندگان همه برابر اما به‌طور متقابل انحصاری هستند: تنها یک خواننده در هر لحظه می‌تواند داده‌های ذخیره‌شده در آرایه را بخواند.
+  </li>
+  <li>یک مصرف‌کننده تنها زمانی می‌تواند از آرایه داده‌ای بخواند که یک تولیدکننده داده‌ای را در آن نوشته باشد، و یک تولیدکننده تنها زمانی می‌تواند داده‌ی جدید را در آرایه بنویسد که داده‌ی موجود در آن مصرف شده باشد.
+  </li>
+</ol>
+
+<p>در این زمینه، می‌توانیم بین دو منبع مشترک تمایز قائل شویم:</p>
+<ol>
+    <ol>
+      <li>آرایه قابل نوشتن
+      </li>
+      <li>آرایهٔ فقط-خواندنی
+      </li>
+    </ol>
+</ol>
+
+<p>دسترسی به این دو منبع مشترک را می‌توان با ماژول‌های همگام‌سازی (<bdi dir="ltr" class="odt-ltr-term">mutexes</bdi>) کنترل کرد، همانطور که قبلاً دیدیم، به طوری که برای هر منبع یک ماژول وجود دارد. هنگامی که یک مصرف‌کننده، جدول فقط-خواندنی را به دست آورد، باید بررسی کند که واقعاً داده‌ای در آن وجود دارد. از یک رویداد برای اطلاع‌رسانی این موضوع به آن استفاده خواهد شد. به همین ترتیب، یک تولیدکننده که جدول فقط-نوشتنی را به دست آورده است، باید منتظر بماند تا زمانی که یک مصرف‌کننده آن را خالی کند. در اینجا نیز از یک رویداد استفاده خواهد شد.</p>
+<p>رویدادهای مورد استفاده بخشی از کلاس <bdi dir="ltr" class="odt-ltr-term">AutoResetEvent</bdi> را تشکیل می‌دهند:</p>
+<p><img src="images/1000000000000224000000DCE09F5CC4.png" width="548" height="220" style="width:14.497cm;height:5.821cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/1000000000000224000000DCE09F5CC4.png" /></p>
+<p>این نوع رویداد مشابه یک متغیر بولی است اما از انتظارهای فعال یا نیمه‌فعال اجتناب می‌کند. بنابراین، اگر مجوز نوشتن توسط یک متغیر بولی <bdi dir="ltr" class="odt-ltr-term">peutEcrire</bdi> کنترل شود، یک تولیدکننده قبل از نوشتن، کدی از نوع زیر را اجرا خواهد کرد:</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-25-1" name="__codelineno-25-1" href="#__codelineno-25-1"></a>while(peutEcrire==false)        &#39; attente active
+</code></pre></div>
+<p>یا</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-26-1" name="__codelineno-26-1" href="#__codelineno-26-1"></a>while(peutEcrire==false) &#39; attente semi-active
+<a id="__codelineno-26-2" name="__codelineno-26-2" href="#__codelineno-26-2"></a>    Thread.Sleep(100)                &#39; attente de 100ms
+<a id="__codelineno-26-3" name="__codelineno-26-3" href="#__codelineno-26-3"></a>end while
+</code></pre></div>
+<p>در روش اول، نخ به‌طور غیرضروری پردازنده را مشغول نگه می‌دارد. در روش دوم، هر ۱۰۰ میلی‌ثانیه وضعیت متغیر بولی <bdi dir="ltr" class="odt-ltr-term">peutEcrire</bdi> را بررسی می‌کند. کلاس <bdi dir="ltr" class="odt-ltr-term">AutoResetEvent</bdi> امکان بهبود بیشتری را فراهم می‌کند: نخ زمانی که رویدادی که منتظر آن است رخ داده باشد، درخواست بیدار شدن خواهد داد:</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-27-1" name="__codelineno-27-1" href="#__codelineno-27-1"></a><span class="n">AutoEvent</span><span class="w"> </span><span class="n">peutEcrire</span><span class="o">=</span><span class="k">new</span><span class="w"> </span><span class="n">AutoResetEvent</span><span class="p">(</span><span class="k">false</span><span class="p">)</span><span class="w">        </span><span class="c">&#39; peutEcrire=false;</span>
+<a id="__codelineno-27-2" name="__codelineno-27-2" href="#__codelineno-27-2"></a><span class="p">....</span>
+<a id="__codelineno-27-3" name="__codelineno-27-3" href="#__codelineno-27-3"></a><span class="n">peutEcrire</span><span class="p">.</span><span class="n">WaitOne</span><span class="p">()</span><span class="w"> </span><span class="c">&#39; le thread attend que l&#39;évt peutEcrire passe à vrai</span>
+</code></pre></div>
+<p>عملیات </p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-28-1" name="__codelineno-28-1" href="#__codelineno-28-1"></a><span class="n">AutoEvent</span><span class="w"> </span><span class="n">peutEcrire</span><span class="o">=</span><span class="k">new</span><span class="w"> </span><span class="n">AutoResetEvent</span><span class="p">(</span><span class="k">false</span><span class="p">)</span><span class="w">        </span><span class="c">&#39; peutEcrire=false;</span>
+</code></pre></div>
+<p>متغیر بوله‌ای <bdi dir="ltr" class="odt-ltr-term">peutEcrire</bdi> را روی <bdi dir="ltr" class="odt-ltr-term">false</bdi> تنظیم می‌کند. این عملیات</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-29-1" name="__codelineno-29-1" href="#__codelineno-29-1"></a>peutEcrire.WaitOne() &#39; le thread attend que l&#39;évt peutEcrire passe à vrai
+</code></pre></div>
+<p>اجرا شده توسط یک نخ باعث می‌شود که آن نخ در صورتی که متغیر بولی <bdi dir="ltr" class="odt-ltr-term">peutEcrire</bdi> درست باشد، ادامه یابد؛ در غیر این صورت، تا زمانی که درست شود مسدود می‌ماند. یک نخ دیگر آن را از طریق عملیات <bdi dir="ltr" class="odt-ltr-term">peutEcrire.Set</bdi>() به مقدار <bdi dir="ltr" class="odt-ltr-term">true</bdi> یا از طریق عملیات <bdi dir="ltr" class="odt-ltr-term">peutEcrire.Reset</bdi>() به مقدار <bdi dir="ltr" class="odt-ltr-term">false</bdi> تنظیم خواهد کرد.</p>
+<p>برنامه تولیدکننده-مصرف‌کننده به شرح زیر است:</p>
+<div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-vb.net">
+<span class="odt-code-line"><span class="odt-code-line-content">&#x27; استفاده از نخ‌های خواندن و نوشتن</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">&#x27;نشان‌دهنده استفاده همزمان از منابع مشترک و همگام‌سازی است</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">&#x27; گزینه‌ها</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">Option</span> <span style="color:#0000ff">Explicit</span> <span style="color:#0000ff">On</span> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">Option</span> <span style="color:#0000ff">Strict</span> <span style="color:#0000ff">On</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">&#x27;استفاده از رشته‌ها</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">Imports</span> System</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">Imports</span> System.Threading</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">Public</span> <span style="color:#0000ff">Class</span> lececr</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    &#x27; متغیرهای کلاس</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#0000ff">Private</span> <span style="color:#0000ff">Shared</span> data(5) <span style="color:#0000ff">As</span> <span style="color:#0000ff">Integer</span>    <span style="font-weight:bold;color:#ff0000">&#x27; ressource partagée entre threads lecteur et threads écrivain</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#0000ff">Private</span> <span style="color:#0000ff">Shared</span> lecteur <span style="color:#0000ff">As</span> Mutex    <span style="font-weight:bold;color:#ff0000">&#x27; variable de synchronisation pour lire le tableau</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#0000ff">Private</span> <span style="color:#0000ff">Shared</span> écrivain <span style="color:#0000ff">As</span> Mutex    <span style="font-weight:bold;color:#ff0000">&#x27; variable de synchronisation pour écrire dans le tableau</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#0000ff">Private</span> <span style="color:#0000ff">Shared</span> objRandom <span style="color:#0000ff">As</span> <span style="color:#0000ff">New</span> Random(DateTime.Now.Second)    <span style="font-weight:bold;color:#ff0000">&#x27; un générateur de nombres aléatoires</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#0000ff">Private</span> <span style="color:#0000ff">Shared</span> peutLire <span style="color:#0000ff">As</span> AutoResetEvent    <span style="font-weight:bold;color:#ff0000">&#x27; signale qu&#x27;on peut lire le contenu de data</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#0000ff">Private</span> <span style="color:#0000ff">Shared</span> peutEcrire <span style="color:#0000ff">As</span> AutoResetEvent</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#0000ff">Public</span> <span style="color:#0000ff">Shared</span> <span style="color:#0000ff">Sub</span> Main(<span style="color:#0000ff">ByVal</span> args() <span style="color:#0000ff">As</span> [String])</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        &#x27; تعداد رشته‌هایی که باید تولید شوند</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#0000ff">Const</span> nbThreads <span style="color:#0000ff">As</span> <span style="color:#0000ff">Integer</span> = 3</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        &#x27; ابتدایی‌سازی پرچم‌ها</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        peutLire = <span style="color:#0000ff">New</span> AutoResetEvent(<span style="color:#0000ff">False</span>)        <span style="font-weight:bold;color:#ff0000">&#x27; on ne peut pas encore lire</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        peutEcrire = <span style="color:#0000ff">New</span> AutoResetEvent(<span style="color:#0000ff">True</span>)        <span style="font-weight:bold;color:#ff0000">&#x27; on peut déjà écrire</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        &#x27; ابتدایی‌سازی متغیرهای همگام‌سازی</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        lecteur = <span style="color:#0000ff">New</span> Mutex         <span style="font-weight:bold;color:#ff0000">&#x27; synchronise les lecteurs</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        écrivain = <span style="color:#0000ff">New</span> Mutex         <span style="font-weight:bold;color:#ff0000">&#x27; synchronise les écrivains</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        &#x27; ایجاد نخ‌های خواننده</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#0000ff">Dim</span> lecteurs(nbThreads) <span style="color:#0000ff">As</span> Thread</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#0000ff">Dim</span> i <span style="color:#0000ff">As</span> <span style="color:#0000ff">Integer</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#0000ff">For</span> i = 0 <span style="color:#0000ff">To</span> nbThreads - 1</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">            &#x27; ایجاد</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">            lecteurs(i) = <span style="color:#0000ff">New</span> Thread(<span style="color:#0000ff">New</span> ThreadStart(<span style="color:#0000ff">AddressOf</span> lire))</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">            lecteurs(i).Name = &quot;lecteur_&quot; &amp; i</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">            &#x27; راه‌اندازی</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">            lecteurs(i).Start()</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#0000ff">Next</span> i</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        &#x27;ایجاد نخ‌های نویسنده</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#0000ff">Dim</span> écrivains(nbThreads) <span style="color:#0000ff">As</span> Thread</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#0000ff">For</span> i = 0 <span style="color:#0000ff">To</span> nbThreads - 1</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">            &#x27; ایجاد</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">            écrivains(i) = <span style="color:#0000ff">New</span> Thread(<span style="color:#0000ff">New</span> ThreadStart(<span style="color:#0000ff">AddressOf</span> écrire))</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">            écrivains(i).Name = &quot;écrivain_&quot; &amp; i</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">            &#x27;شروع</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">            écrivains(i).Start()</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#0000ff">Next</span> i</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        &#x27;پایان دست</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        Console.Out.WriteLine(&quot;fin de Main...&quot;)</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#0000ff">End</span> <span style="color:#0000ff">Sub</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    &#x27; خواندن محتویات جدول</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#0000ff">Public</span> <span style="color:#0000ff">Shared</span> <span style="color:#0000ff">Sub</span> lire()</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        &#x27;بخش بحرانی</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        lecteur.WaitOne()        <span style="font-weight:bold;color:#ff0000">&#x27; un seul lecteur peut passer</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        peutLire.WaitOne()        <span style="font-weight:bold;color:#ff0000">&#x27; on doit pouvoir lire</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        &#x27; خواندن جدول</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#0000ff">Dim</span> i <span style="color:#0000ff">As</span> <span style="color:#0000ff">Integer</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#0000ff">For</span> i = 0 <span style="color:#0000ff">To</span> data.Length - 1</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">            &#x27;منتظر بمانید ۱ ثانیه</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">            Thread.Sleep(1000)</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">            &#x27;نمایش</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">            Console.Out.WriteLine((DateTime.Now.ToString(&quot;hh:mm:ss&quot;) &amp; &quot; : Le lecteur &quot; &amp; Thread.CurrentThread.Name &amp; &quot; a lu le nombre &quot; &amp; data(i)))</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#0000ff">Next</span> i</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        &#x27; دیگر قابل خواندن نیست</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        peutLire.Reset()</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        &#x27; می‌تواند بنویسد</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        peutEcrire.Set()</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        &#x27; پایان بخش بحرانی</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        lecteur.ReleaseMutex()</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#0000ff">End</span> <span style="color:#0000ff">Sub</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    &#x27; نوشتن به آرایه</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#0000ff">Public</span> <span style="color:#0000ff">Shared</span> <span style="color:#0000ff">Sub</span> écrire()</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        &#x27;بخش بحرانی</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        &#x27; فقط یک نویسنده می‌تواند عبور کند</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        écrivain.WaitOne()</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        &#x27; ما باید منتظر مجوز نوشتن بمانیم</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        peutEcrire.WaitOne()</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        &#x27;نوشتن در آرایه</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#0000ff">Dim</span> i <span style="color:#0000ff">As</span> <span style="color:#0000ff">Integer</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#0000ff">For</span> i = 0 <span style="color:#0000ff">To</span> data.Length - 1</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">            &#x27;در حال انتظار ۱ ثانیه</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">            Thread.Sleep(1000)</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">            &#x27;نمایش</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">            data(i) = objRandom.Next(0, 1000)</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">            Console.Out.WriteLine((DateTime.Now.ToString(&quot;hh:mm:ss&quot;) &amp; &quot; : L&#x27;écrivain &quot; &amp; Thread.CurrentThread.Name &amp; &quot; a écrit le nombre &quot; &amp; data(i)))</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#0000ff">Next</span> i</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        &#x27; دیگر نمی‌توان نوشت</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        peutEcrire.Reset()</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        &#x27; خواندن امکان‌پذیر است</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        peutLire.Set()</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        &#x27;پایان بخش بحرانی</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        écrivain.ReleaseMutex()</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#0000ff">End</span> <span style="color:#0000ff">Sub</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">End</span> <span style="color:#0000ff">Class</span></span></span>
+</code></pre></div>
+
+<p>اجرا نتایج زیر را می‌دهد:</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-30-1" name="__codelineno-30-1" href="#__codelineno-30-1"></a>dos&gt;lececr
+<a id="__codelineno-30-2" name="__codelineno-30-2" href="#__codelineno-30-2"></a>fin de Main...
+<a id="__codelineno-30-3" name="__codelineno-30-3" href="#__codelineno-30-3"></a>05:56:56 : L&#39;écrivain écrivain_0 a écrit le nombre 459
+<a id="__codelineno-30-4" name="__codelineno-30-4" href="#__codelineno-30-4"></a>05:56:57 : L&#39;écrivain écrivain_0 a écrit le nombre 955
+<a id="__codelineno-30-5" name="__codelineno-30-5" href="#__codelineno-30-5"></a>05:56:58 : L&#39;écrivain écrivain_0 a écrit le nombre 212
+<a id="__codelineno-30-6" name="__codelineno-30-6" href="#__codelineno-30-6"></a>05:56:59 : L&#39;écrivain écrivain_0 a écrit le nombre 297
+<a id="__codelineno-30-7" name="__codelineno-30-7" href="#__codelineno-30-7"></a>05:57:00 : L&#39;écrivain écrivain_0 a écrit le nombre 37
+<a id="__codelineno-30-8" name="__codelineno-30-8" href="#__codelineno-30-8"></a>05:57:01 : L&#39;écrivain écrivain_0 a écrit le nombre 623
+<a id="__codelineno-30-9" name="__codelineno-30-9" href="#__codelineno-30-9"></a>05:57:02 : Le lecteur lecteur_0 a lu le nombre 459
+<a id="__codelineno-30-10" name="__codelineno-30-10" href="#__codelineno-30-10"></a>05:57:03 : Le lecteur lecteur_0 a lu le nombre 955
+<a id="__codelineno-30-11" name="__codelineno-30-11" href="#__codelineno-30-11"></a>05:57:04 : Le lecteur lecteur_0 a lu le nombre 212
+<a id="__codelineno-30-12" name="__codelineno-30-12" href="#__codelineno-30-12"></a>05:57:05 : Le lecteur lecteur_0 a lu le nombre 297
+<a id="__codelineno-30-13" name="__codelineno-30-13" href="#__codelineno-30-13"></a>05:57:06 : Le lecteur lecteur_0 a lu le nombre 37
+<a id="__codelineno-30-14" name="__codelineno-30-14" href="#__codelineno-30-14"></a>05:57:07 : Le lecteur lecteur_0 a lu le nombre 623
+<a id="__codelineno-30-15" name="__codelineno-30-15" href="#__codelineno-30-15"></a>05:57:08 : L&#39;écrivain écrivain_1 a écrit le nombre 549
+<a id="__codelineno-30-16" name="__codelineno-30-16" href="#__codelineno-30-16"></a>05:57:09 : L&#39;écrivain écrivain_1 a écrit le nombre 34
+<a id="__codelineno-30-17" name="__codelineno-30-17" href="#__codelineno-30-17"></a>05:57:10 : L&#39;écrivain écrivain_1 a écrit le nombre 781
+<a id="__codelineno-30-18" name="__codelineno-30-18" href="#__codelineno-30-18"></a>05:57:11 : L&#39;écrivain écrivain_1 a écrit le nombre 555
+<a id="__codelineno-30-19" name="__codelineno-30-19" href="#__codelineno-30-19"></a>05:57:12 : L&#39;écrivain écrivain_1 a écrit le nombre 812
+<a id="__codelineno-30-20" name="__codelineno-30-20" href="#__codelineno-30-20"></a>05:57:13 : L&#39;écrivain écrivain_1 a écrit le nombre 406
+<a id="__codelineno-30-21" name="__codelineno-30-21" href="#__codelineno-30-21"></a>05:57:14 : Le lecteur lecteur_1 a lu le nombre 549
+<a id="__codelineno-30-22" name="__codelineno-30-22" href="#__codelineno-30-22"></a>05:57:15 : Le lecteur lecteur_1 a lu le nombre 34
+<a id="__codelineno-30-23" name="__codelineno-30-23" href="#__codelineno-30-23"></a>05:57:16 : Le lecteur lecteur_1 a lu le nombre 781
+<a id="__codelineno-30-24" name="__codelineno-30-24" href="#__codelineno-30-24"></a>05:57:17 : Le lecteur lecteur_1 a lu le nombre 555
+<a id="__codelineno-30-25" name="__codelineno-30-25" href="#__codelineno-30-25"></a>05:57:18 : Le lecteur lecteur_1 a lu le nombre 812
+<a id="__codelineno-30-26" name="__codelineno-30-26" href="#__codelineno-30-26"></a>05:57:19 : Le lecteur lecteur_1 a lu le nombre 406
+<a id="__codelineno-30-27" name="__codelineno-30-27" href="#__codelineno-30-27"></a>05:57:20 : L&#39;écrivain écrivain_2 a écrit le nombre 442
+<a id="__codelineno-30-28" name="__codelineno-30-28" href="#__codelineno-30-28"></a>05:57:21 : L&#39;écrivain écrivain_2 a écrit le nombre 83
+<a id="__codelineno-30-29" name="__codelineno-30-29" href="#__codelineno-30-29"></a>^C
+</code></pre></div>
+<p>نکات زیر قابل توجه است:</p>
+<ul>
+  <li>در واقع در هر لحظه تنها یک خواننده وجود دارد، اگرچه در بخش بحرانی <bdi dir="ltr" class="odt-ltr-term">lire</bdi> پردازنده را از دست می‌دهد
+  </li>
+  <li>در واقع تنها یک نویسنده در هر لحظه وجود دارد، اگرچه در بخش بحرانی <bdi dir="ltr" class="odt-ltr-term">écrire</bdi> پردازنده را از دست می‌دهد
+  </li>
+  <li>یک خواننده تنها زمانی می‌خواند که چیزی برای خواندن در آرایه وجود داشته باشد
+  </li>
+  <li>یک نویسنده تنها پس از اینکه آرایه به‌طور کامل خوانده شده باشد، می‌نویسد
+  </li>
+</ul>
+
+
+
+
+
+
+
+
+
+  
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+          <button type="button" class="md-top md-icon" data-md-component="top" hidden>
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+  Back to top
+</button>
+        
+      </main>
+      
+        
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner">
+
+      <div>
+        <a href="https://stahe.github.io" target="_blank">
+          https://stahe.github.io
+        </a>
+        <br>
+        این آموزش دوره, نوشته شده توسط <strong>سرگئه تاه</strong>, تحت شرایط مجوز Creative Commons Attribution-NonCommercial-ShareAlike 3.0 Unported</em> در دسترس عموم قرار گرفته است.
+
+      </div>
+
+    </div>
+  </div>
+
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": ".", "features": ["navigation.sections", "navigation.indexes", "navigation.expand", "toc.integrate", "navigation.top"], "search": "assets/javascripts/workers/search.7a47a382.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+    
+    
+      <script src="assets/javascripts/bundle.e71a0d61.min.js"></script>
+      
+        <script src="javascripts/focus.js"></script>
+      
+    
+  </body>
+</html>
